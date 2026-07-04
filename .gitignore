@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Data and large files
+*.zip
+*.npy
+*.png
+*.pth
+*.pt
+data/
+my_custom_dataset/train_audio/

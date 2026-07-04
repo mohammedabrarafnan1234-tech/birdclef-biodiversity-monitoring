@@ -1,0 +1,9 @@
+torch
+torchaudio
+librosa
+numpy
+pandas
+matplotlib
+soundfile
+kagglehub
+streamlit
